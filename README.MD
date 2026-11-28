@@ -1,5 +1,3 @@
-github action practice
-
-concept
-
-to crate a github action workflow we need a folder called '.github/workflow'
+Gthub Action Practice
+Concept
+To crate a Github Action Workflow we need a folder called '.github/workflow'
